@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>Bugun — Kundalik ibodat va odatlar</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="dark-theme">
+  <div class="app-shell">
+    <header class="top-header">
+      <div>
+        <h1 id="page-title" class="page-title">Bugun</h1>
+        <p id="page-subtitle" class="page-subtitle">1-oy to‘plami · 1-kun</p>
+      </div>
+      <div class="header-actions">
+        <button id="date-badge" class="pill-btn" type="button">1-Dekabr</button>
+        <button id="reset-btn" class="icon-btn" type="button" title="Bugungi kunni tiklash">↺</button>
+      </div>
+    </header>
+
+    <main id="app-content" class="app-content"></main>
+
+    <nav class="bottom-nav" aria-label="Asosiy bo‘limlar">
+      <button class="nav-btn active" data-tab="today" type="button">
+        <span class="nav-icon">◉</span>
+        <span>Bugun</span>
+      </button>
+      <button class="nav-btn" data-tab="dhikr" type="button">
+        <span class="nav-icon">📿</span>
+        <span>Zikr/Salovat</span>
+      </button>
+      <button class="nav-btn" data-tab="quran" type="button">
+        <span class="nav-icon">📖</span>
+        <span>Qur'on</span>
+      </button>
+      <button class="nav-btn" data-tab="prayer" type="button">
+        <span class="nav-icon">🕌</span>
+        <span>Namoz</span>
+      </button>
+      <button class="nav-btn" data-tab="tahajjud" type="button">
+        <span class="nav-icon">🌙</span>
+        <span>Tahajjud</span>
+      </button>
+      <button class="nav-btn" data-tab="fasting" type="button">
+        <span class="nav-icon">✦</span>
+        <span>Ro‘za</span>
+      </button>
+      <button class="nav-btn" data-tab="qazo" type="button">
+        <span class="nav-icon">⏳</span>
+        <span>Qazo</span>
+      </button>
+      <button class="nav-btn" data-tab="cycle" type="button">
+        <span class="nav-icon">↻</span>
+        <span>Sikl</span>
+      </button>
+    </nav>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
